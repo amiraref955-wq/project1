@@ -1,0 +1,6 @@
+{
+  "openrouter_api_key": "",
+  "llm_provider": "openrouter",
+  "custom_api_base_url": "",
+  "custom_api_key": ""
+}
